@@ -3,22 +3,24 @@
   "assets": [
     {
       "repository": "rvben/rumdl",
-      "asset": 733166615,
-      "size": 8442483,
-      "sha256": "225291d073d46654030cb2c256ce98252965e1f475b77fee4f28a3dbb3632cfd",
+      "tag": "v0.3.10",
+      "asset": 809471384,
+      "size": 9205032,
+      "sha256": "ecd0a42518ccf38943d5f80db6e866954b5bd64780d4651eda1a9c731ae6fdc8",
       "file": "rumdl.tar.gz",
       "members": [
         {
           "path": "rumdl",
           "file": "rumdl",
-          "size": 19104288,
-          "sha256": "7f2bce22b4b6278a648ad4b999eee35d4cd6034e3b8bc096cfe2bc3ff9951fbc",
+          "size": 21319320,
+          "sha256": "de63b458cf38d23ccd1296933d3a69db96325eea2d2baa365753cad9c0ed91cf",
           "executable": true
         }
       ]
     },
     {
       "repository": "lycheeverse/lychee",
+      "tag": "lychee-v0.24.2",
       "asset": 409959271,
       "size": 7705781,
       "sha256": "73657a111819a30c47c08352896796f23d64e4eb2b3ed39b6d32149241566fc5",
@@ -35,14 +37,16 @@
     },
     {
       "repository": "biomejs/biome",
-      "asset": 751278589,
-      "size": 99700856,
-      "sha256": "fc1cb7c6664d6fa315144f58bd03096ee5d035e641538840a80262d59203d5dd",
+      "tag": "@biomejs/biome@2.6.9",
+      "asset": 787684768,
+      "size": 100221880,
+      "sha256": "5409e32eb17b47e0d1d9bbf213b749eba1f9c35d8b18fbd2ee55971157918a57",
       "file": "biome",
       "executable": true
     },
     {
       "repository": "crate-ci/typos",
+      "tag": "v1.52.2",
       "asset": 733787189,
       "size": 8281696,
       "sha256": "3b13d1291281d39d01822e54035636487a7a0f228e70097899b1e33aeb0e7e93",
